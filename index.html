@@ -13,11 +13,11 @@
 <meta property="og:image" content="https://ashir-weeding-card.vercel.app/media/og.jpg">
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-<meta name="description" content="Ashir Siddiqui &amp; Esha Khattak are getting married. Mayon, Nikkah, Mehendi and Shalima — 31 December 2026 to 2 January 2027, Multan.">
+<meta name="description" content="Ashir Siddiqui &amp; Esha Khattak are getting married. Nikkah, Mehendi and Shalima — 1 to 2 January 2027, Multan.">
 <meta property="og:type"  content="website">
 <meta property="og:site_name" content="Ashir &amp; Esha">
 <meta property="og:title" content="Ashir Siddiqui &amp; Esha Khattak — Wedding Invitation">
-<meta property="og:description" content="Mayon, Nikkah, Mehendi and Shalima · 31 December 2026 — 2 January 2027 · Multan, Pakistan. Tap to open the invitation.">
+<meta property="og:description" content="Nikkah, Mehendi and Shalima · 1 — 2 January 2027 · Multan, Pakistan. Tap to open the invitation.">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <meta property="og:locale" content="en_PK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ashir Siddiqui &amp; Esha Khattak — Wedding Invitation">
-<meta name="twitter:description" content="Mayon, Nikkah, Mehendi and Shalima · 31 December 2026 — 2 January 2027 · Multan, Pakistan.">
+<meta name="twitter:description" content="Nikkah, Mehendi and Shalima · 1 — 2 January 2027 · Multan, Pakistan.">
 <meta name="theme-color" content="#efe6d6">
 <link rel="icon" href="media/icon.png" sizes="180x180">
 <link rel="apple-touch-icon" href="media/icon.png">
@@ -64,13 +64,6 @@
   --accent:#a8324c; --accent-2:#b1812c; --gold:#c9a227;
   --card:rgba(255,255,255,.62); --card-br:rgba(168,50,76,.2);
   --btn-bg:#a8324c; --btn-ink:#fff5f3; --rule:rgba(168,50,76,.24); --star:0;
-  color-scheme: light;
-}
-:root[data-pal="mayon"]{
-  --ink:#443104; --dim:#86661a; --soft:#a8862f;
-  --accent:#15803d; --accent-2:#d97706; --gold:#b8860b;
-  --card:rgba(255,255,255,.58); --card-br:rgba(21,128,61,.24);
-  --btn-bg:#15803d; --btn-ink:#f4ffe9; --rule:rgba(68,49,4,.24); --star:0;
   color-scheme: light;
 }
 :root[data-pal="nikkah"]{
@@ -125,7 +118,6 @@ body.locked{overflow:hidden;height:100%}
 .p-env      {background:radial-gradient(120% 70% at 50% 0%,#fdf6ee 0%,#f5e6d9 45%,#e8d3c4 100%)}
 .p-welcome,.p-countdown{background:radial-gradient(120% 72% at 50% 4%,#fffaf8 0%,#fbe7e4 42%,#f3cfcd 100%)}
 .p-families {background:radial-gradient(120% 70% at 50% 8%,#fff8f6 0%,#f9e0dd 46%,#efc6c6 100%)}
-.p-mayon    {background:radial-gradient(120% 70% at 50% 0%,#fffdf0 0%,#ffeeb0 36%,#ffd74d 76%,#f6b327 100%)}
 .p-nikkah   {background:radial-gradient(120% 70% at 50% 0%,#ffffff 0%,#fbf8f1 48%,#f1ebdf 100%)}
 .p-mehendi  {background:radial-gradient(120% 70% at 50% 0%,#fffbe8 0%,#ffe9a8 32%,#ffc83d 70%,#f59216 100%)}
 .p-shalima  {background:radial-gradient(120% 70% at 50% 0%,#a01529 0%,#7a0d1f 45%,#4b0711 100%)}
@@ -489,7 +481,7 @@ body.shut #soundBtn,body.shut #rail{opacity:0;pointer-events:none}
 <div id="bg" aria-hidden="true">
   <div class="pal p-env on"></div><div class="pal p-welcome"></div>
   <div class="pal p-countdown"></div><div class="pal p-families"></div>
-  <div class="pal p-mayon"></div><div class="pal p-nikkah"></div>
+  <div class="pal p-nikkah"></div>
   <div class="pal p-mehendi"></div><div class="pal p-shalima"></div>
   <div class="pal p-dholki"></div><div class="pal p-rsvp"></div>
   <div class="pal p-duas"></div><div class="pal p-shukriya"></div>
@@ -539,7 +531,7 @@ body.shut #soundBtn,body.shut #rail{opacity:0;pointer-events:none}
     <p class="p-names"><span>Ashir Siddiqui</span><i>Son of M. Qamar ul Islam Siddiqui</i><em>&amp;</em><span>Esha Khattak</span><i>Daughter of Arif Waseem Khan</i></p>
     <p class="p-tag">We invite you to our wedding</p>
     <div class="p-rule"><i></i><b>&#10022;</b><i></i></div>
-    <p class="p-date">31 . 12 . 2026 &mdash; 02 . 01 . 2027</p>
+    <p class="p-date">01 . 01 . 2027 &mdash; 02 . 01 . 2027</p>
     <p class="p-city">Multan, Pakistan</p>
   </div>
   <p class="scroll-cue">Scroll for the mehfil<span aria-hidden="true">&#8595;</span></p>
@@ -669,20 +661,10 @@ const INVITE = {
   families : "Siddiqui & Khattak",
   whatsapp : "923190390847",                 // digits only, country code first e.g. "923001234567"
   rsvpBy   : "20 December 2026",
-  countTo  : "nikkah",           // mayon | nikkah | mehendi | shalima
+  countTo  : "nikkah",           // nikkah | mehendi | shalima
   hennaName: "Ashir",            // the name hidden in the bride's mehndi
 
   events : [
-    { key:"mayon", pal:"mayon",
-      name:"Mayon", urdu:"مایوں", ordinal:"The first evening",
-      day:"Thursday", dateLabel:"31 December 2026", time:"8:00 PM",
-      startUTC:"20261231T150000Z", endUTC:"20261231T180000Z",
-      venue:"Khattak House", address:"Khattak House, Multan",
-      map:"https://www.google.com/maps/search/Ahmad%20Furqan%20Model%20Girls%20High%20School/@30.180370330810547,71.47467041015625,17z?hl=en",
-      note:"Let's come together to add colour, haldi and happiness to Esha's Mayon.",
-      colors:["#ffd74d","#f6b327","#15803d","#1aa65a"],
-      dress:"Marigold yellow with bottle green." },
-
     { key:"nikkah", pal:"nikkah",
       name:"Nikkah", urdu:"نکاح", ordinal:"The sacred bond",
       day:"Friday", dateLabel:"1 January 2027", time:"7:00 PM",
@@ -1150,7 +1132,6 @@ const FX = {
   welcome:  { kind:"petal", n:30, cols:["#f3b9c0","#e78b9c","#fbdcd9","#d4697e","#f6d7b0"], fall:[.3,.85],  size:[6,13] },
   countdown:{ kind:"petal", n:24, cols:["#f3b9c0","#fbdcd9","#e9a8b4"],                     fall:[.28,.75], size:[6,12] },
   families: { kind:"petal", n:26, cols:["#f0a8b6","#fbdcd9","#e0899c","#f6d7b0"],           fall:[.3,.8],   size:[6,13] },
-  mayon:    { kind:"petal", n:38, cols:["#ffd74d","#f6b327","#ffe9a0","#1aa65a","#ffc107"], fall:[.35,1.0], size:[6,13] },
   nikkah:   { kind:"petal", n:26, cols:["#ffffff","#f7f2e6","#e3ecdc","#f0e2bd"],           fall:[.24,.65], size:[6,12] },
   mehendi:  { kind:"leaf",  n:34, cols:["#15803d","#1aa65a","#ffc83d","#f59216","#d61a7a"], fall:[.34,.95], size:[7,14] },
   shalima:  { kind:"petal", n:44, cols:["#c2102e","#8e0f22","#e8566f","#ffd76a","#f5b9b3"], fall:[.36,1.05],size:[7,15] },
@@ -1468,8 +1449,8 @@ function rukhsatiParty(){
 /* ── 7. The four function pages ──────────────────────────────────────────── */
 function garland(pal){
   const C = {
-    mayon:  ["#f6b327","#ffd74d","#15803d"], nikkah:["#f6f1e4","#e3d6b4","#8ca37b"],
-    mehendi:["#f59216","#ffc83d","#15803d"], shalima:["#c2102e","#8e0f22","#ffd76a"]
+    nikkah: ["#f6f1e4","#e3d6b4","#8ca37b"], mehendi:["#f59216","#ffc83d","#15803d"],
+    shalima:["#c2102e","#8e0f22","#ffd76a"]
   }[pal] || ["#c9a227","#e8bd63","#8ca37b"];
   let s = `<svg class="garland" viewBox="0 0 470 56" aria-hidden="true">
     <path d="M0 6 Q117 46 235 14 T470 8" fill="none" stroke="${C[2]}" stroke-width="2"/>`;
@@ -1505,14 +1486,6 @@ function watermark(pal){
         <path d="M60 430 H410"/>
       </g></svg>`;
   }
-  if(pal === "mayon"){
-    let p = "";
-    for(let k=0;k<3;k++){
-      const x = 70 + k*170;
-      for(let i=0;i<11;i++) p += `<circle cx="${x}" cy="${90+i*34}" r="11" fill="none" stroke="#8a6a12" stroke-width="3"/>`;
-    }
-    return `<svg class="watermark" viewBox="0 0 470 560" aria-hidden="true">${p}</svg>`;
-  }
   if(pal === "mehendi"){
     let p = "";
     for(const [x,y,s,f] of [[110,150,.85,1],[368,210,.7,-1]]){
@@ -1534,9 +1507,8 @@ function gcal(e){
   });
   return "https://calendar.google.com/calendar/render?" + p.toString();
 }
-/* the three functions we filmed; their window sits on frosted glass over the film */
+/* the functions we filmed; their window sits on frosted glass over the film */
 const FILM = {
-  mayon:   { src:"media/mayon.mp4",   still:"media/bg-mayon.jpg"   },
   nikkah:  { src:"media/nikkah.mp4",  still:"media/bg-nikkah.jpg"  },
   mehendi: { src:"media/mehendi.mp4", still:"media/bg-mehendi.jpg" },
   shalima: { src:"media/shalima.mp4", still:"media/bg-shalima.jpg" }
@@ -1904,7 +1876,7 @@ new IntersectionObserver(e => {
   unduckSong();
 }, { threshold:0 }).observe($("#dholki"));
 
-/* the films behind the Mayon, Nikkah and Shalima windows:
+/* the films behind the Nikkah, Mehendi and Shalima windows:
    fetched only when they are nearly in view, played only while they are */
 (function(){
   const films = $$(".evfilm");
